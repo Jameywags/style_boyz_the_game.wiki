@@ -1,59 +1,78 @@
-MG = Mini Game
-BF = Boss Fight
+## Chris
+### Mini Game
+### Boss Fight
+### Voice Lines
+* "Water"
+* "It's good, but it's not Boar's Head"
 
+## Matthieu
+### Mini Game
+### Boss Fight
+### Voice Lines
+* Something about lights
 
-Chris--
-* MG:
-* BF:
+## Chuck
+### Mini Game
+### Boss Fight
+### Voice Lines
+* "SAHHH"
 
-Matthieu--
-* MG:
-* BF:
+## Dave
+### Mini Game
+Help Dave juggle.
+### Boss Fight
+Large Dave sprite juggles things at you.
+### Voice Lines
 
-Chuck--
-* MG:
-* BF:
+## Nem
+### Mini Game
+### Boss Fight
+### Voice Lines
 
-Chris--
-* MG:
-* BF:
+## Nick
+### Mini Game
+### Boss Fight
+### Voice Lines
 
-Dave--
-* MG: help him juggle. 
-* BF: he is big and juggles things at you. 
+## Mickey
+### Mini Game
+### Boss Fight
+### Voice Lines
+* "Water"
 
-Nem--
-* MG:
-* BF:
+Katelyn
+### Mini Game
+### Boss Fight
+### Voice Lines
 
-Nick--
-* MG:
-* BF:
+## Kaleigh
+### Mini Game
+### Boss Fight
+### Voice Lines
+* "Shut Up! Shut up Shut up!"
 
-Mickey--
-* MG:
-* BF:
+## Kelsey
+### Mini Game
+### Boss Fight
+### Voice Lines
+* "Toaaaast?!"
+* "I'm Pickle Riiick!"
 
-Katelyn--
-MG:
-BF:
+## Nicole
+### Mini Game
+### Boss Fight
+### Voice Lines
+* "..."
 
-Kaleigh--
-* MG:
-* BF:
+## Aaron
+### Mini Game
+### Boss Fight
+### Voice Lines
+* "Butch Migga"
 
-Kelsey--
-* MG:
-* BF:
-
-Nicole--
-* MG:
-* BF:
-
-Aaron--
-* MG:
-* BF:
-
-Rachel--
-* MG:
-* BF:
+## Rachel
+### Mini Game
+### Boss Fight
+### Voice Lines
+* "That shouldn't be a thing"
+* "Go Steelers!"
