@@ -1,31 +1,38 @@
-Jamey— 
+## Jamey 
+### Abilities
 * Double jump
-* Long shot, less damage
+* Long range shot
+    * low damage (1 hp)
 
-Bad:
+### Drawbacks
 * Can’t handle spicy food
 * Gets scared easy
 
-Luke—
+## Luke
+### Abilities
 * Wall jump
-* Medium shot, medium damage, push enemies
+* Medium range shot
+    * medium damage (2 hp)
+    * pushes enemies back
 
-Bad:
+### Drawbacks
 * Distracted by volleyballs
-* Can’t drink to much or he pukes
-* Death (puking from drinking)
-* Can’t spend to much money
+* Can’t drink too much or he pukes
+* Can’t spend too much money
 * Always forgets things
 
-Himat—
+## Himat
+### Abilities
 * Ground pound
-* Bigger boi attack that could break walls
 * Can speak other languages (basic girl)
 * Can see through things with his glasses?
+* Short range shot
+    * high damage (4 hp)
+    * can destroy breakable objects
 
-Bad:
+### Drawbacks
 * Can’t swim
 * Morning levels he is asleep
 * Can’t see without glasses
 * Only one who takes fall damage cause he will twist his ankle
-* Bees 
+* Fear of Bees 
