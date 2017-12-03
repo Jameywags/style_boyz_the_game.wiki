@@ -3,57 +3,57 @@ BF = Boss Fight
 
 
 Chris--
-MG:
-BF:
+* MG:
+* BF:
 
 Matthieu--
-MG:
-BF:
+* MG:
+* BF:
 
 Chuck--
-MG:
-BF:
+* MG:
+* BF:
 
 Chris--
-MG:
-BF:
+* MG:
+* BF:
 
 Dave--
-MG: help him juggle. 
-BF: he is big and juggles things at you. 
+* MG: help him juggle. 
+* BF: he is big and juggles things at you. 
 
 Nem--
-MG:
-BF:
+* MG:
+* BF:
 
 Nick--
-MG:
-BF:
+* MG:
+* BF:
 
 Mickey--
-MG:
-BF:
+* MG:
+* BF:
 
 Katelyn--
 MG:
 BF:
 
 Kaleigh--
-MG:
-BF:
+* MG:
+* BF:
 
 Kelsey--
-MG:
-BF:
+* MG:
+* BF:
 
 Nicole--
-MG:
-BF:
+* MG:
+* BF:
 
 Aaron--
-MG:
-BF:
+* MG:
+* BF:
 
 Rachel--
-MG:
-BF:
+* MG:
+* BF:
