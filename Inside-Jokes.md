@@ -1,0 +1,7 @@
+* It's truuuuu
+* I'll tell you when you're older
+* Are fish wet
+* Git gud
+* Butch migga
+* The boi signal like a bat signal. 
+* Tear down a pool. 
