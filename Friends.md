@@ -69,6 +69,9 @@ Katelyn
 ### Boss Fight
 ### Voice Lines
 * "Butch Migga"
+* "You're fucking delusional"
+* "I'm clinically white"
+* "Wish I knew my father"
 
 ## Rachel
 ### Mini Game
