@@ -6,3 +6,4 @@
 * The boi signal like a bat signal. 
 * Tear down a pool. 
 * Helena noise with mini boss
+* Quotes from us on game over screen like COD.
