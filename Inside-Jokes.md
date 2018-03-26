@@ -7,3 +7,4 @@
 * Tear down a pool. 
 * Helena noise with mini boss
 * Quotes from us on game over screen like COD.
+* Country road song when something sad happens.
