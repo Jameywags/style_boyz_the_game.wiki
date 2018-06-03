@@ -7,7 +7,7 @@
 * Trampoline park level (Bounce every time you hit the floor)
 * Lasertron level
 * Get to the end and luke forgot the key so you have to go back a different way. Like the clouds or something. 
-* Himat decided ma to take a short cut and walks into a cave with a giant bee queen and immediately walks out. 
+* Himat decided to take a short cut and walks into a cave with a giant bee queen and immediately walks out. 
 * Wind tunnel 
-* Blizzard caused by dealers weather machine
+* Blizzard caused by Deslers weather machine
 * Desert level and dessert level cause Jamey can spell
