@@ -1,10 +1,10 @@
 ## Chris
-### Mini Game
+
 ### Boss Fight
 ### Voice Lines
 * "Water"
 * "It's good, but it's not Boar's Head"
-
+-------------------------------------------------
 ## Matthieu
 ### Mini Game
 ### Boss Fight
