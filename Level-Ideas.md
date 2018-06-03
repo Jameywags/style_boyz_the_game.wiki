@@ -1,5 +1,4 @@
 * Like the riddle with the chicken, fox, and food. Can’t have Jamey and Himat together or they will argue
-* Other friends could have a level and end up helping later
 * Himat’s ego has come to life (boss fight) (Muhammad masteelyogirl)
 * Driving levels (like trials) with the Jeep, PT cruiser, ambulance, Wheels chair, play song 1000 miles. 
 * Shane can be a boss fight
