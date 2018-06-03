@@ -1,9 +1,12 @@
-## Chris
+**## Chris**
 
 ### Boss Fight
+*
 ### Voice Lines
 * "Water"
 * "It's good, but it's not Boar's Head"
+### Other
+*
 ---
 ## Matthieu
 
