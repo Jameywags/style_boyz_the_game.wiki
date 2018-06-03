@@ -25,8 +25,8 @@
 ---
 ## Dave
 ### Boss Fight
-*Stage: Juggling bowling pins that he throws at you
-*Stage: Have to hit cubes to correct color before you can hit him. Like rubix cube.
+* Stage: Juggling bowling pins that he throws at you
+* Stage: Have to hit cubes to correct color before you can hit him. Like rubix cube.
 Large Dave sprite juggles things at you.
 ### Voice Lines
 *
