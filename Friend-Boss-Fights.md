@@ -25,8 +25,8 @@
 ---
 ## Dave
 ### Boss Fight
-* Stage: Juggling bowling pins that he throws at you
-* Stage: Have to hit cubes to correct color before you can hit him. Like rubix cube.
+* Juggling bowling pins that he throws at you
+* Have to hit cubes to correct color before you can hit him. Like rubix cube.
 Large Dave sprite juggles things at you.
 ### Voice Lines
 *
@@ -43,7 +43,7 @@ Large Dave sprite juggles things at you.
 ---
 ## Nick
 ### Boss Fight
-*
+* Can mess with the code and change so function of the game to make it harder.
 ### Voice Lines
 *
 ### Other
@@ -59,7 +59,7 @@ Large Dave sprite juggles things at you.
 ---
 ##Katelyn
 ### Boss Fight
-*
+* Can mess with the code and change so function of the game to make it harder.
 ### Voice Lines
 *
 ### Other
@@ -75,7 +75,8 @@ Large Dave sprite juggles things at you.
 ---
 ## Kelsey
 ### Boss Fight
-*
+* She warps the art to make it harder
+* Splaters paint at you.
 ### Voice Lines
 * "Toaaaast?!"
 * "I'm Pickle Riiick!"
@@ -84,7 +85,7 @@ Large Dave sprite juggles things at you.
 ---
 ## Nicole
 ### Boss Fight
-*
+* Bunnies attack you
 ### Voice Lines
 * "..."
 ### Other
