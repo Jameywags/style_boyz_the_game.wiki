@@ -12,6 +12,7 @@
 *
 ### Voice Lines
 * Something about lights
+* Something in french
 ### Other
 *
 ---
