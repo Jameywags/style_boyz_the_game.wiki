@@ -1,5 +1,4 @@
 ## Chris
-
 ### Boss Fight
 *
 ### Voice Lines
@@ -9,8 +8,8 @@
 *
 ---
 ## Matthieu
-
 ### Boss Fight
+*
 ### Voice Lines
 * Something about lights
 ---
